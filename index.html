@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인 브랜딩 포트폴리오</title>
+  <meta
+    name="description"
+    content="세련되고 감각적인 단일 페이지 개인 브랜딩 포트폴리오 사이트"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="주요 메뉴">
+      <a class="brand" href="#home">BLUE NOTE</a>
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="메뉴 열기"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links desktop-nav">
+        <a href="#home">홈</a>
+        <a href="#about">자기소개</a>
+        <a href="#portfolio">포트폴리오</a>
+        <a href="#hobby">취미</a>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#home">홈</a>
+      <a href="#about">자기소개</a>
+      <a href="#portfolio">포트폴리오</a>
+      <a href="#hobby">취미</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero shell reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL BRAND SITE</p>
+        <h1>안녕하세요, 이곳은 나를 소개하는 작은 브랜드 사이트입니다.</h1>
+        <p class="hero-text">
+          새로운 경험과 취향, 그리고 작업을 차분하게 담아낸 개인 포트폴리오입니다.
+          복잡하지 않지만 인상적이고, 부드럽게 이어지는 흐름으로 저를 보여주고 싶었습니다.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#portfolio">포트폴리오 보기</a>
+          <a class="button secondary" href="#about">자기소개 보기</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-orb"></div>
+        <div class="hero-card">
+          <span class="mini-label">Creative Direction</span>
+          <strong>Clean, Calm, Blue</strong>
+          <p>심플함과 깊이를 함께 담는 개인 브랜딩 페이지</p>
+        </div>
+      </div>
+      <div class="scroll-cue">
+        <span>SCROLL</span>
+      </div>
+    </section>
+
+    <section id="about" class="section shell reveal">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>배우고 시도하며 방향을 만들어가는 사람</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-profile card">
+          <div class="profile-photo">
+            <!-- 실제 프로필 이미지가 준비되면 아래 내용을 img 태그로 교체하세요. 예: <img src="images/profile.jpg" alt="프로필 사진"> -->
+            <span>PROFILE</span>
+          </div>
+          <div class="profile-copy">
+            <h3>홍길동</h3>
+            <p>
+              새로 배우는 것을 즐기고, 경험을 쌓으며 성장하는 과정을 좋아합니다.
+              다양한 활동과 프로젝트를 통해 저만의 방향을 만들어가고 있습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline card">
+          <h3>이력 타임라인</h3>
+          <ol class="timeline-list">
+            <li>
+              <strong>2021</strong>
+              <p>주요 활동 또는 학업을 시작하며 기반을 다졌습니다.</p>
+            </li>
+            <li>
+              <strong>2022</strong>
+              <p>프로젝트 경험을 통해 실전 감각을 키웠습니다.</p>
+            </li>
+            <li>
+              <strong>2023</strong>
+              <p>역량을 강화하고 다양한 활동 범위를 넓혔습니다.</p>
+            </li>
+            <li>
+              <strong>2024</strong>
+              <p>개인 포트폴리오와 브랜딩 작업을 본격적으로 정리했습니다.</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section shell reveal">
+      <div class="section-heading">
+        <p class="eyebrow">PORTFOLIO</p>
+        <h2>기억에 남는 작업 4가지</h2>
+      </div>
+      <div class="portfolio-grid">
+        <article class="portfolio-card card">
+          <div class="portfolio-thumb gradient-a">
+            <!-- 실제 프로젝트 이미지가 준비되면 background 또는 img로 교체하세요. -->
+          </div>
+          <div class="portfolio-body">
+            <h3>프로젝트 1</h3>
+            <p>첫 번째 대표 작업입니다. 아이디어를 실제 결과물로 구체화한 경험을 담았습니다.</p>
+            <span class="meta">기획 · 디자인 · 구현</span>
+            <a class="text-link" href="#">자세히 보기</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card card">
+          <div class="portfolio-thumb gradient-b"></div>
+          <div class="portfolio-body">
+            <h3>프로젝트 2</h3>
+            <p>두 번째 대표 작업입니다. 사용자 경험과 완성도를 함께 고민한 결과물입니다.</p>
+            <span class="meta">브랜딩 · UI 설계</span>
+            <a class="text-link" href="#">자세히 보기</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card card">
+          <div class="portfolio-thumb gradient-c"></div>
+          <div class="portfolio-body">
+            <h3>프로젝트 3</h3>
+            <p>세 번째 대표 작업입니다. 협업 속에서 역할을 정리하고 밀도 있게 마무리했습니다.</p>
+            <span class="meta">협업 · 문제 해결</span>
+            <a class="text-link" href="#">자세히 보기</a>
+          </div>
+        </article>
+
+        <article class="portfolio-card card">
+          <div class="portfolio-thumb gradient-d"></div>
+          <div class="portfolio-body">
+            <h3>프로젝트 4</h3>
+            <p>네 번째 대표 작업입니다. 저만의 취향과 방향성을 자연스럽게 드러낸 작업입니다.</p>
+            <span class="meta">개인 작업 · 실험</span>
+            <a class="text-link" href="#">자세히 보기</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="hobby" class="section shell reveal">
+      <div class="section-heading">
+        <p class="eyebrow">HOBBY</p>
+        <h2>일상에서 감각을 채우는 취미들</h2>
+      </div>
+      <div class="hobby-grid">
+        <article class="hobby-card card">
+          <div class="hobby-icon">01</div>
+          <h3>취미 1</h3>
+          <p>차분하게 몰입할 수 있는 시간을 통해 생각을 정리하고 새로운 아이디어를 얻습니다.</p>
+        </article>
+        <article class="hobby-card card">
+          <div class="hobby-icon">02</div>
+          <h3>취미 2</h3>
+          <p>리듬과 감각을 쌓아 일상 속에서 창의적인 영감을 자연스럽게 발견합니다.</p>
+        </article>
+        <article class="hobby-card card">
+          <div class="hobby-icon">03</div>
+          <h3>취미 3</h3>
+          <p>새로운 장소와 경험을 통해 시야를 넓히고, 저만의 취향을 더 분명하게 만듭니다.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
