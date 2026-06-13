@@ -1,7 +1,9 @@
 const menuToggle = document.getElementById("menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
-const menuLinks = mobileMenu.querySelectorAll("a");
+const mobileLinks = mobileMenu.querySelectorAll("a");
+const navLinks = document.querySelectorAll(".nav-links a");
 const revealItems = document.querySelectorAll(".reveal");
+const sections = document.querySelectorAll("main section[id]");
 
 function setMenuOpen(isOpen) {
   menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -15,13 +17,11 @@ menuToggle.addEventListener("click", () => {
   setMenuOpen(!isExpanded);
 });
 
-menuLinks.forEach((link) => {
-  link.addEventListener("click", () => {
-    setMenuOpen(false);
-  });
+mobileLinks.forEach((link) => {
+  link.addEventListener("click", () => setMenuOpen(false));
 });
 
-const observer = new IntersectionObserver(
+const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -30,12 +30,31 @@ const observer = new IntersectionObserver(
     });
   },
   {
-    threshold: 0.2
+    threshold: 0.18
   }
 );
 
-revealItems.forEach((item) => {
-  observer.observe(item);
-});
+revealItems.forEach((item) => revealObserver.observe(item));
+
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) {
+        return;
+      }
+
+      navLinks.forEach((link) => {
+        const isActive = link.getAttribute("href") === `#${entry.target.id}`;
+        link.classList.toggle("is-active", isActive);
+      });
+    });
+  },
+  {
+    rootMargin: "-35% 0px -45% 0px",
+    threshold: 0
+  }
+);
+
+sections.forEach((section) => sectionObserver.observe(section));
 
 setMenuOpen(false);
